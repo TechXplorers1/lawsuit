@@ -52,8 +52,16 @@ const Footer = () => {
         </div>
         <div className="border-t border-border/30 pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground font-body">
           <p>© {new Date().getFullYear()} Lawsuit. All rights reserved.</p>
-          <p className="hover:text-gold transition-colors cursor-default">
-            Developed by <span className="font-semibold text-gold/80">Techxplorers PVT Limited</span>
+          <p className="hover:text-gold transition-colors">
+            Developed by{" "}
+            <a
+              href="https://techxplorers.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-gold/80 hover:text-gold "
+            >
+              Techxplorers Private Limited
+            </a>
           </p>
         </div>
       </div>
